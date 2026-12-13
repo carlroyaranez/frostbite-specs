@@ -6,7 +6,7 @@ TEAM: ColdRes
 ## Items
 
 ```csv
-# Conservative tolerance + required full-salary Default benchmark: NPV at 10% = PHP -9227406; no cash payback by Year 10.
+# Conservative tolerance + required full-salary Default benchmark: NPV at 10% = PHP -9227405; no cash payback by Year 10.
 # Other tolerances (NPV at 10%, indicative staffing): Balanced -12709274; Growth-Oriented -20433407; Aggressive -37662426; no payback.
 # Conventional Tech (-7212503) and Accelerated Tech (-8662952) look less negative only by phasing salary payments; neither meets the full-salary-by-Year-4 rule.
 # Sensitivity: 25% lower adoption NPV -9570149; 20% lower price -9501601; one-year launch delay -9615750; all still have no payback.
