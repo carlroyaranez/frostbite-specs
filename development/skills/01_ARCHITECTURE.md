@@ -19,9 +19,9 @@ Frostbite is described as a web and Android product ecosystem. The API repositor
 
 ## Boundaries and decisions
 
-Do not infer that clients access Supabase directly: the API description places the API between database and clients. Confirm actual network paths in source before changing this assumption. No architecture decision record or code-backed tradeoff is available. The supplied `business-logic-v1.0.md` is a template with placeholders, not an approved product specification.
+Do not infer that clients access Supabase directly: the API description places the API between database and clients. Confirm actual network paths in source before changing this assumption. No architecture decision record or code-backed tradeoff is available. The supplied `../../analysis/business-logic-v1.0.md` is a template with placeholders, not an approved product specification.
 
 ## Debt register
 
 1. **Critical knowledge gap:** no product source, manifests, schemas, tests, deployment configuration, or commit history are present in the product repositories. This prevents safe claims about runtime architecture and failure behavior.
-2. **Specification placeholders:** product name, user levels, and requirements in `business-logic-v1.0.md` are largely unfilled; implementations could diverge if treated as requirements.
+2. **Specification placeholders:** product name, user levels, and requirements in `../../analysis/business-logic-v1.0.md` are largely unfilled; implementations could diverge if treated as requirements.

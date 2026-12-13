@@ -2,7 +2,7 @@
 
 **Purpose:** Separate stated privacy requirements from verified security controls.
 
-**Confidence note:** The only security evidence is the requirement text in `business-logic-v1.0.md`, reviewed 2026-11-21. Implementation is absent; code wins (see 16).
+**Confidence note:** The only security evidence is the requirement text in `../../analysis/business-logic-v1.0.md`, reviewed 2026-11-21. Implementation is absent; code wins (see 16).
 
 ## Stated requirements, not verified controls
 

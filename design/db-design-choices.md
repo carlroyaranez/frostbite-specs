@@ -4,7 +4,7 @@ This document records choices shared by local SQLite clients and the Supabase Po
 including portable UUID relationships, optional synchronization behavior, and schema evolution.
 It explains why each choice exists and what it costs.
 
-> **Current MVP scope:** `business-logic-v1.1-proposed.md` excludes offline writes and requires
+> **Current MVP scope:** `../analysis/business-logic-v1.1-proposed.md` excludes offline writes and requires
 > network access for Android. The sync-specific behavior below is future guidance, not an MVP
 > requirement. The UUID identity and `*_uuid` relationship convention, and server-only `id`, still
 > apply. Because MVP writes go through the Laravel API in parent-before-child transactions, the

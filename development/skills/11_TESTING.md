@@ -2,7 +2,7 @@
 
 **Purpose:** Explain the declared confidence gates and identify what cannot yet be assessed.
 
-**Confidence note:** Verified against `git-guidelines.md` on 2026-11-21. No test files or tooling are present; code wins (see 16).
+**Confidence note:** Verified against `../git-guidelines.md` on 2026-11-21. No test files or tooling are present; code wins (see 16).
 
 ## Declared gates
 

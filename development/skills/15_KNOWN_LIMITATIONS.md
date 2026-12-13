@@ -8,9 +8,9 @@
 
 1. **No implementation available:** API, web, and Android repositories contain only a brief `AGENT.md` description. Runtime behavior, setup, and tests cannot be verified.
 2. **No history available:** product repositories have no commits, so fixes, reverts, and incident causes cannot be reconstructed.
-3. **Incomplete requirements:** `business-logic-v1.0.md` contains placeholders for project identity, user roles, and most system requirements. Do not treat placeholders as accepted scope.
+3. **Incomplete requirements:** `../../analysis/business-logic-v1.0.md` contains placeholders for project identity, user roles, and most system requirements. Do not treat placeholders as accepted scope.
 4. **Privacy goals unverified:** privacy and security statements are requirements only; implementation and legal review are not evidenced.
-5. **Release conventions unvalidated:** `git-guidelines.md` specifies a promotion and tagging process, but no CI or deployment config confirms it.
+5. **Release conventions unvalidated:** `../git-guidelines.md` specifies a promotion and tagging process, but no CI or deployment config confirms it.
 
 ## Redesign candidates
 

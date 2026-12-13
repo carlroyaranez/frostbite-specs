@@ -6,7 +6,7 @@
 
 ## Verified and unknown
 
-The API is described as communicating with the Supabase database API. Table names, primary keys, foreign keys, row-level security policies, indexes, delete behavior, migration tooling, backup policy, and retention rules are unknown. `business-logic-v1.0.md` states privacy goals (including location protection and retention limits) as a required solution layer, but supplies no implemented controls.
+The API is described as communicating with the Supabase database API. Table names, primary keys, foreign keys, row-level security policies, indexes, delete behavior, migration tooling, backup policy, and retention rules are unknown. `../../analysis/business-logic-v1.0.md` states privacy goals (including location protection and retention limits) as a required solution layer, but supplies no implemented controls.
 
 ## Change checklist
 
